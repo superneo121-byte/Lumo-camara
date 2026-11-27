@@ -1,0 +1,7 @@
+# Copy to android/key.properties (never commit it) and fill in your own values.
+# Create a key with:
+#   keytool -genkey -v -keystore ~/lumo-release.jks -keyalg RSA -keysize 2048 -validity 10000 -alias lumo
+storePassword=CHANGE_ME
+keyPassword=CHANGE_ME
+keyAlias=lumo
+storeFile=/absolute/path/to/lumo-release.jks

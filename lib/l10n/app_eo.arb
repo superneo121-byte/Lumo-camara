@@ -1,0 +1,62 @@
+{
+  "@savePath_description": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "@version": {
+    "placeholders": {
+      "versionNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "appSettings": "PROGRAMAJ AGORDOJ",
+  "autoSmall": "AŬTOMATA",
+  "back": "Reen",
+  "choosePath": "Elektu dosierujon",
+  "enableCompression": "Ŝalti kunpremadon",
+  "enableCompression_description": "Uzi kunpremadon kiam vi konservas bildojn por ŝpari diskospacon",
+  "focusMode": "Fokusa reĝimo",
+  "focusModeAuto": "AŬTOMATA FOKUSO",
+  "focusModeLocked": "ŜLOSITA FOKUSO",
+  "format": "Bilda kunpremada formato",
+  "format_description": "Ŝanĝi la bildan kunpremadan formaton (implicite: JPEG/JPG)",
+  "fps": "Videoframfrekvenco",
+  "fps_description": "Altaj kadraj rapidoj super 60 fps dependas de via aparato kaj la elektita rezolucio",
+  "keepEXIFMetadata": "Konservi EXIF-datenojn",
+  "language": "Lingvo",
+  "language_description": "Ŝanĝi la programan lingvon",
+  "leftHandedMode": "Maldekstramanula reĝimo",
+  "less": "KAŜI IOM",
+  "lockedSmall": "ŜLOSITA",
+  "more": "PLI",
+  "next": "Sekven",
+  "off": "Malŝaltita",
+  "pauseVideo": "Paŭzigi filmon",
+  "permissionsTitle": "PERMESOJ",
+  "resolution": "Distingivo",
+  "resolution_description": "Ŝanĝi la fotilan distingivon",
+  "resumeVideo": "Malpaŭzigi filmon",
+  "savePath": "Konserva dosierujo",
+  "savePath_description": "Aktuala dosierujo: {path}",
+  "saving": "KONSERVADO",
+  "settings": "Agordoj",
+  "startRecordingVideo": "Ekregistri filmon",
+  "startWithFrontCamera": "Komenci per antaŭa kamerao",
+  "stopVideo": "Ĉesigi filmon",
+  "systemLanguage": "Sistema lingvo",
+  "takePicture": "Foti",
+  "theme": "Etoso",
+  "themeBlack": "Nigra etoso",
+  "themeDark": "Malhela etoso",
+  "themeLight": "Hela etoso",
+  "themeSystem": "Sistema etoso",
+  "theme_description": "Ŝanĝi la programan etoson",
+  "timer": "Tempumilo",
+  "version": "Versio {versionNumber}",
+  "welcomeTitle": "BONVENON",
+  "welcomeTitle_description": "Gratulon! Vi pretas uzi ĉi tiun fotilan programon."
+}

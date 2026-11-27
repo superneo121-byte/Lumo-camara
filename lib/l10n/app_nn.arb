@@ -1,0 +1,22 @@
+{
+  "enableCompression": "Slå på komprimering",
+  "enableCompression_description": "Bruk komprimering når du lagrar bilete for å spare lagringsplass.",
+  "fps": "Videobildefrekvens",
+  "fps_description": "Høge bildefrekvensar over 60 fps avheng av eininga di og vald oppløysing",
+  "getStarted": "Byrj",
+  "giveCameraPermission": "Gje tilgjenge til kamera",
+  "giveMicrophonePermission": "Gje tilgjenge til mikrofonar",
+  "giveStoragePermission": "Gje tilgjenge til gøyme",
+  "pauseVideo": "Stans video",
+  "permissionsTitle": "Tilgjenge",
+  "permissionsTitle_description": "For å nytte kameraet må du gje det tilgjenge til kamera og gøyme.",
+  "resumeVideo": "Hald fram video",
+  "savePathTitle": "Gøymesti",
+  "startRecordingVideo": "Tak opp video",
+  "stopVideo": "Stogg video",
+  "switchToPictureMode": "Byt til biletmodus",
+  "switchToVideoRecordingMode": "Byt til videoopptaksmodus",
+  "takePicture": "Tak bilete",
+  "welcomeTitle": "Velkomen",
+  "welcomeTitle_description": "Du kan no nytte denne appen."
+}

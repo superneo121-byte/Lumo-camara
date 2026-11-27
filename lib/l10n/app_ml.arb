@@ -1,0 +1,58 @@
+{
+  "@savePath_description": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "@version": {
+    "placeholders": {
+      "versionNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "appSettings": "പ്രയോഗത്തിന്റെ ക്രമീകരണങ്ങൾ",
+  "autoSmall": "സ്വയമേവ",
+  "back": "തിരികെ",
+  "cameraBehaviour": "ക്യാമറ പെരുമാറ്റം",
+  "choosePath": "പാത തിരഞ്ഞെടുക്കുക",
+  "disableAudio": "ശബ്ദം പ്രവർത്തനരഹിതമാക്കുക",
+  "enableCompression": "സങ്കുചിതപ്പെടുത്തൽ സജീവമാക്കുക",
+  "enableCompression_description": "ചിത്രങ്ങൾ സേവ് ചെയ്യുമ്പോൾ സംഭരണശേഷി ലാഭിക്കാൻ സങ്കുചിതപ്പെടുത്തൽ ഉപയോഗിക്കുക",
+  "enableMaximumScreenBrightness": "പരമാവധി സ്ക്രീൻ തെളിച്ചം",
+  "enableMaximumScreenBrightness_description": "പ്രവർത്തനക്ഷമമാക്കുമ്പോൾ, നിങ്ങളുടെ ഉപകരണത്തിന്റെ സ്‌ക്രീൻ തെളിച്ചം പരമാവധി സജ്ജമാക്കും",
+  "format": "ചിത്രം ചുരുക്കൽ ഫോർമാറ്റ്",
+  "format_description": "ചിത്രത്തിന്റെ ചുരുക്കൽ ഫോർമാറ്റ് മാറ്റുക (സ്ഥിരസ്ഥിതിട്: JPEG/JPG)",
+  "fps": "വീഡിയോ ഫ്രെയിം നിരക്ക്",
+  "fps_description": "60 fps-നു മുണ്ടുള്ള ഉയർന്ന ഫ്രെയിംനിരക്ക് നിങ്ങളുടെ ഉപകരണത്തെയും തിരഞ്ഞെടുക്കപ്പെട്ട റെസല്യൂഷനിനെയും ആശ്രയിക്കുന്നു",
+  "getStarted": "ആരംഭിക്കുക",
+  "giveCameraPermission": "ക്യാമറ അനുമതി നൽകുക",
+  "giveStoragePermission": "സംഭരണ അനുമതി നൽകുക",
+  "imageCompressionQuality": "ചിത്രം ചുരുക്കലിന്റെ നിലവാരം",
+  "imageCompressionQuality_description": "താഴ്ന്ന ചുരുക്കല്‍ ഗുണനിലവാരം എന്നാൽ ചെറിയ വലിപ്പവും മോശമായ ഗുണനിലവാരവും അർത്ഥമാക്കുന്നു, ഉയർന്ന ചുരുക്കല്‍ ഗുണനിലവാരം എന്നാൽ വലിയ വലിപ്പവും മികച്ച നിലവാരവും അർത്ഥമാക്കുന്നു",
+  "language": "ഭാഷ",
+  "language_description": "പ്രയോഗത്തിന്റെ ഭാഷ മാറ്റുക",
+  "less": "കുറവ് കാണിക്കുക",
+  "license": "GitHub-ലെ GPLv3-ന് കീഴിൽ കോഡ് അനുമതി ചെയ്‌തിരിക്കുന്നു. നിങ്ങൾക്ക് എന്തെങ്കിലും പ്രശ്‌നങ്ങൾ നേരിടുകയോ ഒരു സവിശേഷത അഭ്യർത്ഥിക്കുകയോ ചെയ്യുകയാണെങ്കിൽ, ദയവായി GitHub-ൽ ഒരു പ്രശ്നം തുറക്കുക. നന്ദി!",
+  "more": "കൂടുതൽ",
+  "next": "അടുത്തത്",
+  "permissionsTitle": "അനുമതികൾ",
+  "reset": "പുനഃസജ്ജമാക്കുക",
+  "savePath": "പാത സംരക്ഷിക്കുക",
+  "savePathTitle": "പാത സംരക്ഷിക്കുക",
+  "savePath_description": "നിലവിലെ പാത: {path}",
+  "saving": "സംരക്ഷിക്കുന്നു",
+  "selectPath": "പാത തിരഞ്ഞെടുക്കുക",
+  "settings": "ക്രമീകരണങ്ങൾ",
+  "shutterSound": "അടയ്ക്കുന്ന ശബ്ദം പ്രവർത്തനരഹിതമാക്കുക",
+  "startWithFrontCamera": "മുൻവശത്തെ ക്യാമറ ഉപയോഗിച്ച് ആരംഭിക്കുക",
+  "startWithFrontCamera_description": "പ്രയോഗം തുറക്കുമ്പോൾ എപ്പോഴും മുൻവശത്തെ ക്യാമറ ഉപയോഗിച്ച് തുടങ്ങുക",
+  "switchToPictureMode": "ചിത്ര രീതിയിലേക്ക് മാറുക",
+  "takePicture": "ചിത്രം എടുക്കുക",
+  "timer": "ടൈമർ",
+  "version": "പതിപ്പ് {versionNumber}",
+  "welcomeTitle": "സ്വാഗതം",
+  "welcomeTitle_description": "അഭിനന്ദനങ്ങൾ! ഈ ക്യാമറ പ്രയോഗം ഉപയോഗിക്കാൻ നിങ്ങൾ തയ്യാറാണ്."
+}

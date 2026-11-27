@@ -1,4 +1,4 @@
-name: Build debug APK
+name: Build universal APK
 
 on:
   workflow_dispatch:
@@ -47,7 +47,7 @@ jobs:
       - name: Install dependencies
         run: flutter pub get
 
-      - name: Build debug APK
+      - name: Build universal APK
         env:
           GRADLE_OPTS: -Dorg.gradle.daemon=false
         run: flutter build apk --debug --no-pub
@@ -56,16 +56,17 @@ jobs:
         id: apk
         run: |
           VERSION=$(grep '^version:' pubspec.yaml | awk '{print $2}' | tr '+' '-')
-          cp build/app/outputs/flutter-apk/app-debug.apk "lumo-camera-${VERSION}-debug.apk"
-          ls -l lumo-camera-*-debug.apk
-          echo "file=lumo-camera-${VERSION}-debug.apk" >> "$GITHUB_OUTPUT"
+          cp build/app/outputs/flutter-apk/app-release.apk "lumo-camera-${VERSION}-universal.apk"
+          ls -l lumo-camera-*-universal.apk
+          unzip -l "lumo-camera-${VERSION}-universal.apk" | grep -E "lib/.*/libflutter.so"
+          echo "file=lumo-camera-${VERSION}-universal.apk" >> "$GITHUB_OUTPUT"
           echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
 
       - name: Create GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG="debug-${{ steps.apk.outputs.version }}-run${{ github.run_number }}"
+          TAG="universal-${{ steps.apk.outputs.version }}-run${{ github.run_number }}"
           gh release create "$TAG" "${{ steps.apk.outputs.file }}" \
-            --title "Lumo Camera debug build #${{ github.run_number }}" \
-            --notes "Debug APK built by GitHub Actions (auto-signed with the debug key). Commit ${{ github.sha }}."
+            --title "Lumo Camera universal APK #${{ github.run_number }}" \
+            --notes "Universal release APK (arm64-v8a, armeabi-v7a, x86_64) built by GitHub Actions, signed with the debug key. Commit ${{ github.sha }}."
